@@ -1,0 +1,7 @@
+node_modules/
+.npm/
+*.log
+.DS_Store
+Thumbs.db
+portfolio.db
+zeeshan-portfolio.zip
